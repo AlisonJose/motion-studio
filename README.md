@@ -9,7 +9,7 @@ Este repositório guarda só os **arquivos já compilados** (`npm run package:pw
 
 ## Atualizar
 1. No repositório de desenvolvimento, rode `npm run package:pwa`.
-2. Substitua o conteúdo daqui pelo conteúdo do ZIP gerado, mantendo `README.md`, `_headers` e `.nojekyll`.
+2. Substitua o conteúdo daqui pelo conteúdo do ZIP gerado, mantendo `README.md`, `CLAUDE.md`, `_headers` e `.nojekyll`.
 3. Faça commit e push em `main`. O GitHub Pages atualiza sozinho.
 4. Cloudflare Pages (projeto `motion-studio`, envio direto): publique de novo a pasta com `npx wrangler pages deploy . --project-name motion-studio --branch main`, ou peça ao Claude para reenviar.
 
